@@ -1,13 +1,13 @@
 # Nicolas R. (atoomic)
 
-> Nicolas R. — known online as atoomic — is a technology leader specializing in agentic orchestration, AI-assisted engineering, and resilient Perl/CPAN systems. He leads a department at WebPros and is a long-time open-source contributor to the Perl toolchain. This is his personal portfolio at https://atoomic.org/.
+> Nicolas R. — known online as atoomic — is an AI Architect at WebPros, designing the AI platforms, multi-agent systems and guardrails that let engineering teams ship with AI agents. He owns the reference architecture for the company's AI automation platform and the agent-orchestration system running across nine product areas, on top of twenty years of systems engineering and resilient Perl/CPAN work. He is a long-time open-source contributor to the Perl toolchain. This is his personal portfolio at https://atoomic.org/.
 
 ## Profile & expertise
-- [Home](https://atoomic.org/): Technology leader building agentic systems, AI-assisted engineering workflows, and resilient platforms.
-- [About](https://atoomic.org/#about): Depth in systems engineering combined with direction in AI delivery.
-- [Capabilities](https://atoomic.org/#capabilities): Agentic orchestration, AI-assisted development, and RAG & knowledge systems.
-- [Skills](https://atoomic.org/#skills): Languages and runtimes (Perl, Python, C, XS, JavaScript, PHP, Swift), AI tooling, frameworks, and infrastructure.
-- [Experience](https://atoomic.org/#experience): Leadership and architecture roles across hosting, platforms, and innovation.
+- [Home](https://atoomic.org/): AI Architect building agentic systems, LLM platforms, and the guardrails that make agentic delivery safe.
+- [About](https://atoomic.org/#about): Depth in systems engineering combined with direction in AI delivery — AI that ships is an architecture problem, not a model problem.
+- [Capabilities](https://atoomic.org/#capabilities): AI architecture, agentic AI, multi-agent systems, MLOps, RAG & knowledge systems, and AI-assisted development.
+- [Skills](https://atoomic.org/#skills): AI architecture, agentic AI, multi-agent systems, LLM platforms, RAG, MLOps, prompt engineering; solution, software and cloud architecture; distributed systems, Kubernetes, Docker; languages and runtimes (Perl, Python, C, XS, JavaScript, PHP, Swift).
+- [Experience](https://atoomic.org/#experience): AI Architect at WebPros (Aug 2026–present), previously WordPress Department Manager and Technical Lead Manager there; Technical Architect at Anantys; CTO & Innovation Consultant at Emoticonnect; twelve years at cPanel; R&D leadership at Weborama.
 - [FAQ](https://atoomic.org/#faq): Frequently asked questions about Nicolas R.'s work and how to reach him.
 
 ## Open source
@@ -15,7 +15,7 @@
 - [MetaCPAN — ATOOMIC](https://metacpan.org/author/ATOOMIC): Published Perl modules on CPAN.
 
 ## Links
-- [LinkedIn](https://www.linkedin.com/in/nicolas-rochelemagne-71b4722/)
+- [LinkedIn](https://www.linkedin.com/in/atoomic/)
 - [X — atoomic](https://x.com/atoomic)
-- [Résumé (PDF)](https://raw.githubusercontent.com/atoomic/atoomic.github.io/master/n_rochelemagne-resume.pdf)
+- [Résumé (PDF)](https://atoomic.org/resume/nicolas-rochelemagne-resume-ATS.pdf)
 - [Contact](https://atoomic.org/#contact)
