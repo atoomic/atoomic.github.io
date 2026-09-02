@@ -1795,6 +1795,11 @@ button {
     display: none;
   }
 
+  /* Keep the two hero lines unbroken on the narrowest phones (320px). */
+  .hero-title {
+    font-size: clamp(2.7rem, 16vw, 5.7rem);
+  }
+
   .hero-actions .button {
     width: 100%;
   }
